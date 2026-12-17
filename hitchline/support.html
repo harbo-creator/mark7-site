@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hitchline Support | Mark 7 Industries LLC</title>
+<meta name="description" content="Help with Hitchline: signing in, new phones, rotation and pay setup, credential reminders, calendars and deleting your account.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#ffffff; --muted:#777777; --line:#161616; --accent:#ffffff; --bg:#000000; --card:#0b0b0b; --edge:#222222; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 24px; }
+  header { border-bottom:1px solid var(--line); background:#000; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; height:64px; }
+  .logo { display:block; flex-shrink:0; line-height:0; }
+  .logo img { display:block; height:34px; width:auto; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:.95rem; }
+  .appbar { border-bottom:1px solid var(--line); }
+  .appbar .wrap { display:flex; align-items:center; gap:22px; height:48px; font-size:.9rem; overflow-x:auto; white-space:nowrap; }
+  .appbar strong { font-weight:500; color:var(--ink); }
+  .appbar a { color:var(--muted); text-decoration:none; }
+  .appbar a[aria-current="page"] { color:var(--ink); }
+  main.wrap { padding-top:56px; padding-bottom:64px; }
+  h1 { font-family:"Archivo Black", Impact, sans-serif; font-weight:400; text-transform:uppercase; font-size:clamp(1.8rem, 7vw, 2.4rem); line-height:1.08; margin-bottom:16px; }
+  h2 { font-size:.75rem; font-weight:500; letter-spacing:.3em; text-transform:uppercase; color:var(--muted); margin:48px 0 12px; }
+  p, li { color:#bbbbbb; }
+  a { color:var(--accent); overflow-wrap:anywhere; }
+  code { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.85em; color:#ddd; background:#141414; padding:1px 5px; overflow-wrap:anywhere; }
+  .intro { font-size:1.08rem; }
+  .faq { border-top:1px solid var(--edge); }
+  details { border-bottom:1px solid var(--edge); }
+  summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:16px; min-height:56px; padding:14px 0; font-weight:500; color:var(--ink); }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"+"; flex-shrink:0; font-size:1.4rem; font-weight:400; line-height:1; color:var(--muted); transition:transform .2s; }
+  details[open] summary::after { transform:rotate(45deg); }
+  summary:focus-visible { outline:2px solid #fff; outline-offset:4px; }
+  .answer { padding:0 0 20px; }
+  .answer p + p, .answer ol + p { margin-top:12px; }
+  .answer ol { padding-left:22px; margin-top:4px; }
+  .answer li + li { margin-top:6px; }
+  .contact { border:1px solid var(--edge); background:var(--card); padding:22px; }
+  .contact p + p { margin-top:12px; }
+  .links { display:flex; flex-wrap:wrap; gap:12px 28px; margin-top:40px; }
+  .links a { color:var(--ink); }
+  footer { border-top:1px solid var(--line); padding:32px 0 48px; color:var(--muted); font-size:.9rem; }
+  footer a { color:var(--muted); }
+  @media (prefers-reduced-motion: reduce) { summary::after { transition:none; } }
+  @media (max-width:520px) {
+    .logo img { height:26px; }
+    nav a { margin-left:14px; font-size:.9rem; }
+    nav a.home { display:none; }
+    main.wrap { padding-top:40px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/assets/logo.png" width="1707" height="351" alt="Mark 7 Industries"></a>
+    <nav><a class="home" href="/">Home</a><a href="/support.html">Support</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav>
+  </div>
+</header>
+<div class="appbar">
+  <div class="wrap"><strong>Hitchline</strong><a href="/hitchline/">Overview</a><a href="/hitchline/support.html" aria-current="page">App Support</a></div>
+</div>
+
+<main class="wrap">
+  <h1>Hitchline Support</h1>
+  <p class="intro">Questions, bugs or ideas? Email <a href="mailto:contact@mark7industries.com?subject=Hitchline">contact@mark7industries.com</a>.</p>
+
+  <h2>Signing in and new phones</h2>
+  <div class="faq">
+    <details>
+      <summary>How do I sign in?</summary>
+      <div class="answer">
+        <p>Sign in with Apple or Google. A connection is needed once to sign in; after that the app works offline.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Does Hitchline work offline at sea?</summary>
+      <div class="answer">
+        <p>Yes. After the first sign-in, Hitchline works fully offline. Changes you make at sea sync when you're back in range.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I move to a new phone?</summary>
+      <div class="answer">
+        <p>On the new phone, sign in with the same Apple or Google account and your records come down from the cloud.</p>
+        <p>You can also export a full backup (<strong>More → Export &amp; backup</strong>) and restore it.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2>Using the app</h2>
+  <div class="faq">
+    <details>
+      <summary>How do I set up my rotation?</summary>
+      <div class="answer">
+        <p>Set your rotation once (14/14, 28/28 or your own) and Hitchline lays out every hitch month by month.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Crew change slipped. Can I change just one hitch?</summary>
+      <div class="answer">
+        <p>Yes. Adjust a single hitch and the rest of your schedule stays put.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I set up my pay?</summary>
+      <div class="answer">
+        <p>Choose how you're paid: a day rate with overtime, travel days and bonuses, or AMO-style monthly working and benefits bases with vacation days. Hitchline then estimates what you've earned so far and what you'll have by crew change. Pay figures are estimates from the numbers you enter; your payroll, contract or union is the final word.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do credential reminders work?</summary>
+      <div class="answer">
+        <p>Add your MMC, medical certificate, TWIC, STCW and other endorsements. Hitchline works out when to file, with a processing buffer you control, and reminds you before it's late.</p>
+        <p>Reminders are scheduled on your phone, so turn on notifications when the app asks. If you said no earlier, you can turn them on in your iPhone's <strong>Settings &gt; Notifications &gt; Hitchline</strong>.</p>
+        <p>File-by dates are reminders, not official guidance. Check requirements with the National Maritime Center.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Can I print or save a PDF?</summary>
+      <div class="answer">
+        <p>Yes. You can print your schedule, pay or credentials, or save them as a PDF. You can also export your records as CSV or a full backup.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I add my hitches to my calendar?</summary>
+      <div class="answer">
+        <p>On iPhone, open <strong>More → Calendar → Add a copy to my calendar</strong>.</p>
+        <p>Live Google Calendar sync is set up from the web version of Hitchline.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2>Deleting your account</h2>
+  <div class="faq">
+    <details>
+      <summary>How do I delete my account and data?</summary>
+      <div class="answer">
+        <p>In the app, open <strong>More → Delete account &amp; cloud data</strong>. It deletes your cloud records, your sign-in account and that phone's copy.</p>
+        <p>If you can't open the app, email <a href="mailto:contact@mark7industries.com?subject=Hitchline%20account%20deletion">contact@mark7industries.com</a> from the address on your account.</p>
+        <p>See the <a href="/hitchline/privacy.html">Hitchline privacy notice</a> for exactly what is deleted.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Email <a href="mailto:contact@mark7industries.com?subject=Hitchline">contact@mark7industries.com</a>. To report a bug, include your phone model, iOS version and the steps that cause it. Please don't send credential numbers or photos of your documents.</p>
+  </div>
+
+  <div class="links">
+    <a href="/hitchline/">Hitchline</a>
+    <a href="/hitchline/privacy.html">Privacy Policy</a>
+    <a href="/terms.html">Terms of Use</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Mark 7 Industries LLC &middot; <a href="/">Home</a> &middot; <a href="/support.html">Support</a> &middot; <a href="/terms.html">Terms</a> &middot; <a href="/privacy.html">Privacy</a></div>
+</footer>
+</body>
+</html>
